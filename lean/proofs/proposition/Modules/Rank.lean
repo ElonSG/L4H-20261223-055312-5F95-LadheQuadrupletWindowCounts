@@ -1,5 +1,4 @@
 import PrefixProof
-import Mathlib.Tactic
 
 namespace QuadExtension
 

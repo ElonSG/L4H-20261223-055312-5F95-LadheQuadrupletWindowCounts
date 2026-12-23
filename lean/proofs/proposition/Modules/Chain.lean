@@ -1,5 +1,4 @@
 import Target
-import Mathlib.Tactic
 
 namespace QuadExtension
 

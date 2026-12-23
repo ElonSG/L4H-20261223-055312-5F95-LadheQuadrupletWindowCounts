@@ -1,6 +1,9 @@
 -- Adapted from the Lean proof posted by chronoai-shining in the topic's issue 2.
 -- Keep the original count and exact rank argument. The certificate arrays use List.toArray.
 import CountBridge
+import Mathlib.Tactic.FinCases
+import Mathlib.Tactic.IntervalCases
+import Mathlib.Tactic.NormNum
 
 theorem prime_not_small_mod {p d : ℕ} (hp : p.Prime) (hd : 2≤d) (hlt : d<p) : p%d ≠ 0 := by
   intro he

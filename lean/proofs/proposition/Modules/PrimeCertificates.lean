@@ -1,7 +1,7 @@
 -- Generic primality certificate lemmas reused from the 3AA6 research record.
 import Mathlib.NumberTheory.LucasPrimality
 import Mathlib.FieldTheory.Finite.Basic
-import Mathlib.Tactic
+import Mathlib.Tactic.NormNum.Prime
 
 namespace QuadExtension
 

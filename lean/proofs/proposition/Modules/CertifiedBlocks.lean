@@ -9,7 +9,7 @@ def CertifiedBlock (lo hi count : ℕ) : Prop :=
     ∀ p ∈ starts, lo ≤ p ∧ p < hi ∧ quadStart p
 
 theorem certified_of_batch (starts : List ℕ) (lo hi count inverse : ℕ)
-    (verification : (factorTree 17 1 * inverse) % batchProduct starts = 1)
+    (verification : (screeningProduct * inverse) % batchProduct starts = 1)
     (size : count ≤ starts.length)
     (order : starts.IsChain (· < ·))
     (bounds : starts.all (fun p => decide (lo ≤ p ∧ p < hi)) = true)

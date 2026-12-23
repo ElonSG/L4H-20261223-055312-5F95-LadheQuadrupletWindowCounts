@@ -1,7 +1,6 @@
 -- Adapted from the Lean proof posted by chronoai-shining in the topic's issue 2.
 -- Keep the original count and exact rank argument. The certificate arrays use List.toArray.
 import Target
-import Mathlib.Tactic
 import Mathlib.Data.Nat.Prime.Basic
 
 instance : DecidablePred quadStart := fun p => by unfold quadStart; infer_instance
